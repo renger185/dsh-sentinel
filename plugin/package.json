@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "哨兵系统（自动化任务）：看守定时任务，异常亮红点、正常亮绿点，一眼看出任务有没有出事。",
+  "keywords": ["dsh-plugin", "deepseek-harness", "sentinel", "automation", "schedule"],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "ai_auto.js",
+    "sentinel_dedupe.js",
+    "realtime_reconcile.js",
+    "missed_heal.js",
+    "stuck_check.js",
+    "status_reason.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "_429接力.js",
+    "rescue_watch.js",
+    "rescue_alert.js",
+    "sentinel_route_guard.js",
+    "sentinel_schedule_bridge.js",
+    "sentinel_search.js",
+    "push_channel.js",
+    "exec_router.js",
+    "exec_router_judge.js"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout"]
+    }
+  }
+}

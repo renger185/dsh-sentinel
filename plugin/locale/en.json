@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sentinel System",
+    "description": "Watches scheduled tasks: a standing guard in the sidebar lights a red dot when a task is missing, stopped or altered, and a green dot when every task checks out."
+  }
+}

@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-sentinel
+      name: '@local/dsh-sentinel'
+      config:
+        dir: '<WORKSPACE_ROOT>/管理/哨兵系统'
